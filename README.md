@@ -1,19 +1,12 @@
-## Water and Electricity Bill Calculator
-
-•Problem Statement
--Some home’s may forget their total bill’s or over-use and waste the resource’s of their 
-
-•Problem Objective
--To help households monitor their water and electricity bills and encourage responsible resource consumption.
+## Project Title: Water and Electricity Bill Monitoring
 
 
-The program will calculate water bills based on the selected water provider's rate (e.g., Prime Water at ₱4 per liter, Manila Water at ₱3 per liter, or S-Water Service at ₱2 per liter). It will also calculate electricity bills according to the chosen electricity provider's rate (e.g., Leyeco at ₱4 per kWh or Flash at ₱2 per kWh). Finally, the program will display the calculated water bill, electricity bill, and total amount to be payed
+Project description:
+A python program that will help households manage and monitor their utility bills.
 
-Inputs:
-•Previous water and electricity meter readings.
-•Current water and electricity meter readings.
-•Name of the selected water provider.
-•Name of the selected electricity provider.
+Features:
+• Direct comparition of previous and current reading.
+• Alerts if a bill is higher than average.
+• 
 
-Output:
-“Hello, customer! Your water bill from [Water Company Name] is ₱[Water Bill], while your electricity bill from [Electricity Company Name] is ₱[Electricity Bill]. Your total bill is ₱[Total Amount].”
+ 
